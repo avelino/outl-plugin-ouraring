@@ -5,7 +5,7 @@
     "": {
       "name": "outl-plugin-ouraring",
       "dependencies": {
-        "@outl/plugin-sdk": "0.14.0",
+        "@outl/plugin-sdk": "0.15.0",
       },
       "devDependencies": {
         "esbuild": "^0.28.2",
@@ -66,7 +66,7 @@
 
     "@esbuild/win32-x64": ["@esbuild/win32-x64@0.28.2", "", { "os": "win32", "cpu": "x64" }, "sha512-5ebpxr3nWMzrL/rnUI755Jkuee0bHL/Gq0WTF9lvcpv73wAp5eu8MfBUgWK9bhWvZjj7yX8etf/8tI8Ney695g=="],
 
-    "@outl/plugin-sdk": ["@outl/plugin-sdk@0.14.0", "", {}, "sha512-w4XXcjeafjNWDFREcbcxu+iQI6F7Z/h1ynF7+8v9K9+NIJvrV8aOvilqcIsSLyn3eDe8dSQmtZV9iZic2CDG7g=="],
+    "@outl/plugin-sdk": ["@outl/plugin-sdk@0.15.0", "", {}, "sha512-4UHWW7p42aq+eTCNhyn7CzreVFAB36X0QNzBiyuVpLN7cRvHJMuSQN6sshWIWKpZHt4lZZDn34jn4vLyD+Lg+A=="],
 
     "@typescript/typescript-aix-ppc64": ["@typescript/typescript-aix-ppc64@7.1.2", "", { "os": "aix", "cpu": "ppc64" }, "sha512-YsNgZa+GznqU44qLeZgixR7cwSCJO9WHuI0bf7CtPV8Z1knfzy5kIU/I+P5b4BLtNNLyz6OAbDHLzCFN+jJLpg=="],
 
